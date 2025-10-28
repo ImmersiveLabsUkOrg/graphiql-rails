@@ -1,5 +1,17 @@
 # graphiql-rails
 
+## 2.0.0
+
+### New Features
+
+- Upgrade to GraphiQL version 5
+- Add support for Action Cable subscriptions
+
+### Breaking Changes
+
+- Switch from Webpack to Vite for build system
+- Replace server-rendered views with pre-built HTML file
+
 ## 1.10.5
 
 - Fix: Add `ActionDispatch::Static` middleware even when it's not already present in the app #126

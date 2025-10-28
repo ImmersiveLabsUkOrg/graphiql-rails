@@ -1,5 +1,5 @@
 module GraphiQL
   module Rails
-    VERSION = "1.10.5"
+    VERSION = "2.0.0"
   end
 end
